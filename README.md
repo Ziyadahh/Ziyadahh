@@ -11,9 +11,9 @@ Most of them are rejected, and I write down why.
 </a>
 
 [Signal Engine](https://github.com/Ziyadahh/signal-engine) is the part of it that others can use:
-small Python modules, among them a look-ahead detector for any pandas function, an order ledger
-against double orders, an emergency stop, and a comparison with random trades. The trading rules
-are not in there.
+small Python modules, among them a look-ahead detector for pandas functions, an order ledger against
+double orders, an emergency stop, and a comparison with random trades. The trading rules are not in
+there.
 
 [The website](https://ziyadahh.github.io/signal-engine/) shows the system itself: its record with
 the falls, how it decides, its corrections, and the faults that were planted to test its own checks.
@@ -34,11 +34,11 @@ the falls, how it decides, its corrections, and the faults that were planted to 
   <img src="assets/signal-desk.gif" width="640" alt="The price of crude oil on black, as a moving picture. It begins with the finished picture: the 200-day line, amber and at 92 dollars, lies above the last price at 87 dollars, and the words say: under the line, the rule says out. Then pointers with the names of language models come in, with the small labels that they put on the price. A pointer named Judge goes over the labels: 12 are true and 5 are struck out.">
 </a>
 
-A private page of the same system. Nine language models read one chart, here the price of crude
-oil. Plain code checks every mark that they put on it; in this round it struck out 5 of 17. The
-models do not decide. On 599 charts with hidden names the best of the four that took part was right
-on 342, simply staying in on 338, and the 200-day line on 332 (from the private record). None of
-the three is clearly better, so the one that everybody can check by hand decides: the line.
+A private page of the same system. Nine language models read one chart, here the price of crude oil,
+and seven of them put marks on it. Plain code strikes out every mark that is wrong: 5 of 17 in this
+round. On 599 charts with hidden names the best of the four models that took part was right about
+the next month 342 times, simply staying in 338 times, and the 200-day line 332 times. No clear
+lead, so no model decides. The line does: it was no better, but everybody can check it by hand.
 
 [Watch the film with sound, and step through all 17 marks](https://ziyadahh.github.io/signal-engine/desk/).
 Its voice and its music are made by machine. Prices in the film: U.S. Energy Information
