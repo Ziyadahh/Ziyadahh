@@ -12,8 +12,11 @@ Most of them are rejected, and I write down why.
 
 [Signal Engine](https://github.com/Ziyadahh/signal-engine) is the part of it that others can use:
 small Python modules, among them a look-ahead detector for any pandas function, an order ledger
-that never sends twice, an emergency stop, and tests that tell skill from luck. The trading rules
+against double orders, an emergency stop, and a comparison with random trades. The trading rules
 are not in there.
+
+[The website](https://ziyadahh.github.io/signal-engine/) shows the system itself: its record with
+the falls, how it decides, its corrections, and the faults that were planted to test its own checks.
 
 ## Three things worth reading
 
@@ -21,25 +24,25 @@ are not in there.
   It changes the later rows, runs a function again, and fails when an older value moves. Its
   first version missed a whole kind of leak, and the file says which.
 - [The order ledger](https://github.com/Ziyadahh/signal-engine/blob/main/src/signal_engine/orders/ledger.py).
-  An order is claimed on disk before it leaves, so a crash cannot send it twice.
+  An order is claimed on disk before it leaves. After a crash nothing leaves a second time by itself.
 - [The rejected ideas](https://github.com/Ziyadahh/signal-engine/blob/main/docs/rejected.md).
   The trading rules that were tested and thrown out, and why.
 
 ## Signal Desk
 
-<a href="https://github.com/Ziyadahh/Ziyadahh/blob/main/assets/signal-desk.mp4">
+<a href="https://ziyadahh.github.io/signal-engine/desk/">
   <img src="assets/signal-desk.gif" width="640" alt="The price of crude oil on black, as a moving picture. It begins with the finished picture: the 200-day line, amber and at 92 dollars, lies above the last price at 87 dollars, and the words say: under the line, the rule says out. Then pointers with the names of language models come in, with the small labels that they put on the price. A pointer named Judge goes over the labels: 12 are true and 5 are struck out.">
 </a>
 
 A private page of the same system. Nine language models read one chart, here the price of crude
-oil. Plain code checks every mark that they put on it; in this round it struck out 5 of 17. One
-200-day average decides. The models do not decide, because they were tested first: on 599 charts
-with hidden names the best of the four that took part was right on 342, and simply staying in was
-right on 338 (numbers from the private record).
+oil. Plain code checks every mark that they put on it; in this round it struck out 5 of 17. The
+models do not decide. On 599 charts with hidden names the best of the four that took part was right
+on 342, simply staying in on 338, and the 200-day line on 332 (from the private record). None of
+the three is clearly better, so the one that everybody can check by hand decides: the line.
 
-[The film](https://github.com/Ziyadahh/Ziyadahh/blob/main/assets/signal-desk.mp4) has sound. Its
-voice and its music are made by machine. Prices in the film: U.S. Energy Information Administration
-(Dec 2026).
+[Watch the film with sound, and step through all 17 marks](https://ziyadahh.github.io/signal-engine/desk/).
+Its voice and its music are made by machine. Prices in the film: U.S. Energy Information
+Administration (Dec 2026).
 
 ## What I do not claim
 
